@@ -1,0 +1,2 @@
+[10-Dec-2026 01:08:06 Etc/GMT-5] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in C:\OSPanel\home\somnia.local\block\db.php on line 7
+[10-Dec-2026 01:22:07 Etc/GMT-5] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in C:\OSPanel\home\somnia.local\block\db.php on line 7
