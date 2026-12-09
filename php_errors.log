@@ -1,2 +1,7 @@
 [10-Dec-2026 01:08:06 Etc/GMT-5] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in C:\OSPanel\home\somnia.local\block\db.php on line 7
 [10-Dec-2026 01:22:07 Etc/GMT-5] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in C:\OSPanel\home\somnia.local\block\db.php on line 7
+[10-Dec-2026 01:28:26 Etc/GMT-5] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in C:\OSPanel\home\somnia.local\block\db.php on line 7
+[10-Dec-2026 01:29:52 Etc/GMT-5] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in C:\OSPanel\home\somnia.local\block\db.php on line 7
+[10-Dec-2026 01:32:58 Etc/GMT-5] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in C:\OSPanel\home\somnia.local\block\db.php on line 7
+[10-Dec-2026 01:33:34 Etc/GMT-5] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in C:\OSPanel\home\somnia.local\block\db.php on line 7
+[10-Dec-2026 01:51:59 Etc/GMT-5] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in C:\OSPanel\home\somnia.local\block\db.php on line 7
