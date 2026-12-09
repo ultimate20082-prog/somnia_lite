@@ -4,7 +4,7 @@ ini_set('display_errors', '0'); // 0 = выключить показ на экр
 ini_set('log_errors', '1');     // 1 = включить запись в лог
 ini_set('error_log', __DIR__ . '/../php_errors.log'); // Путь к файлу лога
 if (session_status() === PHP_SESSION_NONE) {
-    session_start();
+session_start();
 }
 
 $host = 'MySQL-8.4';
