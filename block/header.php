@@ -8,5 +8,9 @@
     <?php if (!empty($_SESSION['user_id'])): ?>
       <a href="profile.php">Кабинет</a>
     <?php endif; ?>
+    <!-- Кнопка режима погружения -->
+    <button id="immersiveToggle" class="btn-immersive" title="Режим погружения">
+      <span class="icon">🌙</span>
+    </button>
   </nav>
 </div>
