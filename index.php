@@ -33,7 +33,7 @@
             <div class="card-body">
               <span class="tag"><?= htmlspecialchars($r['category_name']) ?></span>
               <h3><?= htmlspecialchars($r['title']) ?></h3>
-              <p><?= htmlspecialchars($r['excerpt']) ?></p>
+              <p><?= htmlspecialchars(preg_replace('/\[Категория:.*?\]\s*/u', '', $r['excerpt'])) ?></p>
             </div>
           </a>
         <?php endforeach; ?>
